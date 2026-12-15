@@ -1,6 +1,6 @@
 # Hi, I'm Tanush
 
-I'm a third-year Electronics and VLSI Engineering student at SVNIT, Surat. I'm working toward mobile robotics and autonomous systems, especially the problem of a robot knowing where it is when GPS isn't available.
+I'm a third-year B.Tech student in Electronics Engineering (VLSI Design and Technology) at SVNIT, Surat. I'm working toward mobile robotics and autonomous systems, especially the problem of a robot knowing where it is when GPS isn't available.
 
 I'm currently a research intern at SVNIT under Dr. Shweta N. Shah on an ISRO-related anti-jamming drone project. My part is the GPS-denied navigation subsystem: visual-inertial odometry with a depth camera, alongside GPS and IMU odometry.
 
